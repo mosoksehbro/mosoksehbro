@@ -6,11 +6,11 @@
     "location": "Indonesia"
   },
   "summary": {
-    "total_contributions": 1854,
+    "total_contributions": 1859,
     "total_commits": 42,
     "total_prs": 1,
     "total_issues": 0,
-    "current_streak": 9,
+    "current_streak": 0,
     "longest_streak": 19,
     "public_repos": 9,
     "private_repos": 30,
@@ -33,8 +33,8 @@
       },
       {
         "day": "Wed",
-        "count": 275,
-        "ratio": 0.64
+        "count": 280,
+        "ratio": 0.65
       },
       {
         "day": "Thu",
@@ -53,49 +53,49 @@
       }
     ]
   },
-  "total_bytes": 80195041,
+  "total_bytes": 80624002,
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 31927004,
-      "percentage": 39.81,
+      "bytes": 31927130,
+      "percentage": 39.6,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 19474408,
-      "percentage": 24.28,
+      "bytes": 19794683,
+      "percentage": 24.55,
       "color": "#7355dd"
     },
     {
       "name": "PHP",
       "bytes": 18470829,
-      "percentage": 23.03,
+      "percentage": 22.91,
       "color": "#4F5D95"
     },
     {
       "name": "TypeScript",
       "bytes": 2844698,
-      "percentage": 3.55,
+      "percentage": 3.53,
       "color": "#3178c6"
+    },
+    {
+      "name": "Python",
+      "bytes": 2140002,
+      "percentage": 2.65,
+      "color": "#3572A5"
     },
     {
       "name": "C++",
       "bytes": 2089080,
-      "percentage": 2.6,
+      "percentage": 2.59,
       "color": "#f34b7d"
     },
     {
       "name": "Go",
       "bytes": 2064304,
-      "percentage": 2.57,
+      "percentage": 2.56,
       "color": "#00ADD8"
-    },
-    {
-      "name": "Python",
-      "bytes": 2031442,
-      "percentage": 2.53,
-      "color": "#3572A5"
     },
     {
       "name": "Vue",
