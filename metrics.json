@@ -53,24 +53,24 @@
       }
     ]
   },
-  "total_bytes": 82873924,
+  "total_bytes": 82950306,
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 31927130,
-      "percentage": 38.52,
+      "percentage": 38.49,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 21368622,
-      "percentage": 25.78,
+      "bytes": 21445004,
+      "percentage": 25.85,
       "color": "#7355dd"
     },
     {
       "name": "PHP",
       "bytes": 18470829,
-      "percentage": 22.29,
+      "percentage": 22.27,
       "color": "#4F5D95"
     },
     {
@@ -88,7 +88,7 @@
     {
       "name": "C++",
       "bytes": 2101197,
-      "percentage": 2.54,
+      "percentage": 2.53,
       "color": "#f34b7d"
     },
     {
