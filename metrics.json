@@ -10,7 +10,7 @@
     "total_commits": 41,
     "total_prs": 1,
     "total_issues": 0,
-    "current_streak": 18,
+    "current_streak": 0,
     "longest_streak": 19,
     "public_repos": 9,
     "private_repos": 30,
@@ -53,54 +53,54 @@
       }
     ]
   },
-  "total_bytes": 82950306,
+  "total_bytes": 83363333,
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 31927130,
-      "percentage": 38.49,
+      "percentage": 38.3,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 21445004,
-      "percentage": 25.85,
+      "bytes": 21858031,
+      "percentage": 26.22,
       "color": "#7355dd"
     },
     {
       "name": "PHP",
       "bytes": 18470829,
-      "percentage": 22.27,
+      "percentage": 22.16,
       "color": "#4F5D95"
     },
     {
       "name": "TypeScript",
       "bytes": 2844698,
-      "percentage": 3.43,
+      "percentage": 3.41,
       "color": "#3178c6"
     },
     {
       "name": "Python",
       "bytes": 2210713,
-      "percentage": 2.67,
+      "percentage": 2.65,
       "color": "#3572A5"
     },
     {
       "name": "C++",
       "bytes": 2101197,
-      "percentage": 2.53,
+      "percentage": 2.52,
       "color": "#f34b7d"
     },
     {
       "name": "Go",
       "bytes": 2067297,
-      "percentage": 2.49,
+      "percentage": 2.48,
       "color": "#00ADD8"
     },
     {
       "name": "Rust",
       "bytes": 569058,
-      "percentage": 0.69,
+      "percentage": 0.68,
       "color": "#dea584"
     },
     {
