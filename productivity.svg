@@ -8,13 +8,13 @@
     <g transform="translate(35, 0)">
       <rect x="0" y="64" width="48" height="18" rx="3" fill="#7aa2f7" opacity="0.66" />
       <text x="24" y="98" text-anchor="middle" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px">Sun</text>
-      <text x="24" y="60" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">198</text>
+      <text x="24" y="60" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">196</text>
     </g>
 
     <g transform="translate(127, 0)">
       <rect x="0" y="40" width="48" height="42" rx="3" fill="#7aa2f7" opacity="1.00" />
       <text x="24" y="98" text-anchor="middle" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px">Mon</text>
-      <text x="24" y="36" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">460</text>
+      <text x="24" y="36" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">455</text>
     </g>
 
     <g transform="translate(219, 0)">
@@ -24,13 +24,13 @@
     </g>
 
     <g transform="translate(311, 0)">
-      <rect x="0" y="56" width="48" height="26" rx="3" fill="#7aa2f7" opacity="0.78" />
+      <rect x="0" y="56" width="48" height="26" rx="3" fill="#7aa2f7" opacity="0.77" />
       <text x="24" y="98" text-anchor="middle" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px">Wed</text>
-      <text x="24" y="52" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">288</text>
+      <text x="24" y="52" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">282</text>
     </g>
 
     <g transform="translate(403, 0)">
-      <rect x="0" y="54" width="48" height="28" rx="3" fill="#7aa2f7" opacity="0.80" />
+      <rect x="0" y="54" width="48" height="28" rx="3" fill="#7aa2f7" opacity="0.81" />
       <text x="24" y="98" text-anchor="middle" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px">Thu</text>
       <text x="24" y="50" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">309</text>
     </g>
@@ -42,9 +42,9 @@
     </g>
 
     <g transform="translate(587, 0)">
-      <rect x="0" y="66" width="48" height="16" rx="3" fill="#7aa2f7" opacity="0.63" />
+      <rect x="0" y="66" width="48" height="16" rx="3" fill="#7aa2f7" opacity="0.64" />
       <text x="24" y="98" text-anchor="middle" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px">Sat</text>
-      <text x="24" y="62" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">180</text>
+      <text x="24" y="62" text-anchor="middle" fill="#38bdae" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10px" font-weight="600">181</text>
     </g>
   </g>
 </svg>
