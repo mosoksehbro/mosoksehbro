@@ -6,15 +6,15 @@
     "location": "Indonesia"
   },
   "summary": {
-    "total_contributions": 1901,
+    "total_contributions": 1903,
     "total_commits": 41,
     "total_prs": 1,
     "total_issues": 0,
-    "current_streak": 3,
+    "current_streak": 5,
     "longest_streak": 19,
     "public_repos": 9,
     "private_repos": 30,
-    "collab_repos": 15,
+    "collab_repos": 16,
     "weekday_distribution": [
       {
         "day": "Sun",
@@ -28,12 +28,12 @@
       },
       {
         "day": "Tue",
-        "count": 290,
+        "count": 291,
         "ratio": 0.64
       },
       {
         "day": "Wed",
-        "count": 282,
+        "count": 283,
         "ratio": 0.62
       },
       {
@@ -53,102 +53,102 @@
       }
     ]
   },
-  "total_bytes": 83701201,
+  "total_bytes": 101145852,
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 31927130,
-      "percentage": 38.14,
+      "bytes": 31954690,
+      "percentage": 31.59,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 22175904,
-      "percentage": 26.49,
+      "bytes": 22699178,
+      "percentage": 22.44,
       "color": "#7355dd"
     },
     {
       "name": "PHP",
       "bytes": 18470829,
-      "percentage": 22.07,
+      "percentage": 18.26,
       "color": "#4F5D95"
     },
     {
-      "name": "TypeScript",
-      "bytes": 2844698,
-      "percentage": 3.4,
-      "color": "#3178c6"
+      "name": "Rust",
+      "bytes": 16429607,
+      "percentage": 16.24,
+      "color": "#dea584"
     },
     {
       "name": "Python",
-      "bytes": 2210713,
-      "percentage": 2.64,
+      "bytes": 3082085,
+      "percentage": 3.05,
       "color": "#3572A5"
     },
     {
+      "name": "TypeScript",
+      "bytes": 2849752,
+      "percentage": 2.82,
+      "color": "#3178c6"
+    },
+    {
       "name": "C++",
-      "bytes": 2119234,
-      "percentage": 2.53,
+      "bytes": 2223077,
+      "percentage": 2.2,
       "color": "#f34b7d"
     },
     {
       "name": "Go",
       "bytes": 2067297,
-      "percentage": 2.47,
+      "percentage": 2.04,
       "color": "#00ADD8"
-    },
-    {
-      "name": "Rust",
-      "bytes": 569058,
-      "percentage": 0.68,
-      "color": "#dea584"
     },
     {
       "name": "Vue",
       "bytes": 263157,
-      "percentage": 0.31,
+      "percentage": 0.26,
       "color": "#41b883"
     },
     {
       "name": "Java",
       "bytes": 223598,
-      "percentage": 0.27,
+      "percentage": 0.22,
       "color": "#b07219"
     },
     {
       "name": "Hack",
       "bytes": 185199,
-      "percentage": 0.22,
+      "percentage": 0.18,
       "color": "#878787"
     },
     {
       "name": "SCSS",
       "bytes": 174564,
-      "percentage": 0.21,
+      "percentage": 0.17,
       "color": "#c6538c"
+    },
+    {
+      "name": "Shell",
+      "bytes": 155099,
+      "percentage": 0.15,
+      "color": "#89e051"
     },
     {
       "name": "Less",
       "bytes": 144948,
-      "percentage": 0.17,
+      "percentage": 0.14,
       "color": "#1d365d"
-    },
-    {
-      "name": "Shell",
-      "bytes": 102100,
-      "percentage": 0.12,
-      "color": "#89e051"
     },
     {
       "name": "PowerShell",
       "bytes": 80624,
-      "percentage": 0.1,
+      "percentage": 0.08,
       "color": "#012456"
     },
     {
       "name": "PLpgSQL",
       "bytes": 47308,
-      "percentage": 0.06,
+      "percentage": 0.05,
       "color": "#336790"
     },
     {
@@ -160,7 +160,7 @@
     {
       "name": "Rich Text Format",
       "bytes": 24781,
-      "percentage": 0.03,
+      "percentage": 0.02,
       "color": "#7aa2f7"
     },
     {
