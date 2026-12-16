@@ -6,7 +6,7 @@
     "location": "Indonesia"
   },
   "summary": {
-    "total_contributions": 1903,
+    "total_contributions": 1956,
     "total_commits": 41,
     "total_prs": 1,
     "total_issues": 0,
@@ -33,8 +33,8 @@
       },
       {
         "day": "Wed",
-        "count": 283,
-        "ratio": 0.62
+        "count": 336,
+        "ratio": 0.74
       },
       {
         "day": "Thu",
@@ -53,54 +53,54 @@
       }
     ]
   },
-  "total_bytes": 101145852,
+  "total_bytes": 101640987,
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 31954690,
-      "percentage": 31.59,
+      "percentage": 31.44,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
       "bytes": 22699178,
-      "percentage": 22.44,
+      "percentage": 22.33,
       "color": "#7355dd"
     },
     {
       "name": "PHP",
       "bytes": 18470829,
-      "percentage": 18.26,
+      "percentage": 18.17,
       "color": "#4F5D95"
     },
     {
       "name": "Rust",
-      "bytes": 16429607,
-      "percentage": 16.24,
+      "bytes": 16905834,
+      "percentage": 16.63,
       "color": "#dea584"
     },
     {
       "name": "Python",
       "bytes": 3082085,
-      "percentage": 3.05,
+      "percentage": 3.03,
       "color": "#3572A5"
     },
     {
       "name": "TypeScript",
       "bytes": 2849752,
-      "percentage": 2.82,
+      "percentage": 2.8,
       "color": "#3178c6"
     },
     {
       "name": "C++",
       "bytes": 2223077,
-      "percentage": 2.2,
+      "percentage": 2.19,
       "color": "#f34b7d"
     },
     {
       "name": "Go",
       "bytes": 2067297,
-      "percentage": 2.04,
+      "percentage": 2.03,
       "color": "#00ADD8"
     },
     {
@@ -147,14 +147,14 @@
     },
     {
       "name": "PLpgSQL",
-      "bytes": 47308,
-      "percentage": 0.05,
+      "bytes": 66216,
+      "percentage": 0.07,
       "color": "#336790"
     },
     {
       "name": "Dockerfile",
       "bytes": 35473,
-      "percentage": 0.04,
+      "percentage": 0.03,
       "color": "#384d54"
     },
     {
