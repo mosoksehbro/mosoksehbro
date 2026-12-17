@@ -53,35 +53,35 @@
       }
     ]
   },
-  "total_bytes": 101640987,
+  "total_bytes": 101833005,
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 31954690,
-      "percentage": 31.44,
+      "percentage": 31.38,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 22699178,
-      "percentage": 22.33,
+      "bytes": 22710856,
+      "percentage": 22.3,
       "color": "#7355dd"
     },
     {
       "name": "PHP",
       "bytes": 18470829,
-      "percentage": 18.17,
+      "percentage": 18.14,
       "color": "#4F5D95"
     },
     {
       "name": "Rust",
-      "bytes": 16905834,
-      "percentage": 16.63,
+      "bytes": 17086171,
+      "percentage": 16.78,
       "color": "#dea584"
     },
     {
       "name": "Python",
-      "bytes": 3082085,
+      "bytes": 3082088,
       "percentage": 3.03,
       "color": "#3572A5"
     },
@@ -94,7 +94,7 @@
     {
       "name": "C++",
       "bytes": 2223077,
-      "percentage": 2.19,
+      "percentage": 2.18,
       "color": "#f34b7d"
     },
     {
