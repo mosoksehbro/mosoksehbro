@@ -10,7 +10,7 @@
     "total_commits": 41,
     "total_prs": 1,
     "total_issues": 0,
-    "current_streak": 5,
+    "current_streak": 0,
     "longest_streak": 19,
     "public_repos": 9,
     "private_repos": 30,
@@ -53,42 +53,42 @@
       }
     ]
   },
-  "total_bytes": 101833005,
+  "total_bytes": 101993994,
   "languages": [
     {
       "name": "JavaScript",
       "bytes": 31954690,
-      "percentage": 31.38,
+      "percentage": 31.33,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
       "bytes": 22710856,
-      "percentage": 22.3,
+      "percentage": 22.27,
       "color": "#7355dd"
     },
     {
       "name": "PHP",
       "bytes": 18470829,
-      "percentage": 18.14,
+      "percentage": 18.11,
       "color": "#4F5D95"
     },
     {
       "name": "Rust",
-      "bytes": 17086171,
-      "percentage": 16.78,
+      "bytes": 17247160,
+      "percentage": 16.91,
       "color": "#dea584"
     },
     {
       "name": "Python",
       "bytes": 3082088,
-      "percentage": 3.03,
+      "percentage": 3.02,
       "color": "#3572A5"
     },
     {
       "name": "TypeScript",
       "bytes": 2849752,
-      "percentage": 2.8,
+      "percentage": 2.79,
       "color": "#3178c6"
     },
     {
@@ -148,7 +148,7 @@
     {
       "name": "PLpgSQL",
       "bytes": 66216,
-      "percentage": 0.07,
+      "percentage": 0.06,
       "color": "#336790"
     },
     {
