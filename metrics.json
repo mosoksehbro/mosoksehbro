@@ -6,149 +6,149 @@
     "location": "Indonesia"
   },
   "summary": {
-    "total_contributions": 1939,
+    "total_contributions": 2537,
     "total_commits": 24,
     "total_prs": 1,
     "total_issues": 0,
-    "current_streak": 2,
-    "longest_streak": 19,
+    "current_streak": 3,
+    "longest_streak": 24,
     "public_repos": 9,
     "private_repos": 30,
     "collab_repos": 18,
     "weekday_distribution": [
       {
         "day": "Sun",
-        "count": 196,
-        "ratio": 0.43
+        "count": 216,
+        "ratio": 0.36
       },
       {
         "day": "Mon",
-        "count": 457,
+        "count": 603,
         "ratio": 1.0
       },
       {
         "day": "Tue",
-        "count": 290,
-        "ratio": 0.63
+        "count": 405,
+        "ratio": 0.67
       },
       {
         "day": "Wed",
-        "count": 336,
-        "ratio": 0.74
+        "count": 471,
+        "ratio": 0.78
       },
       {
         "day": "Thu",
-        "count": 297,
+        "count": 391,
         "ratio": 0.65
       },
       {
         "day": "Fri",
-        "count": 175,
-        "ratio": 0.38
+        "count": 221,
+        "ratio": 0.37
       },
       {
         "day": "Sat",
-        "count": 188,
-        "ratio": 0.41
+        "count": 230,
+        "ratio": 0.38
       }
     ]
   },
-  "total_bytes": 104144965,
+  "total_bytes": 110336238,
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 31955701,
-      "percentage": 30.68,
+      "bytes": 31957046,
+      "percentage": 28.96,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 22787350,
-      "percentage": 21.88,
+      "bytes": 22799961,
+      "percentage": 20.66,
       "color": "#7355dd"
     },
     {
+      "name": "PHP",
+      "bytes": 19988962,
+      "percentage": 18.12,
+      "color": "#4F5D95"
+    },
+    {
       "name": "Rust",
-      "bytes": 18817842,
-      "percentage": 18.07,
+      "bytes": 19461157,
+      "percentage": 17.64,
       "color": "#dea584"
     },
     {
-      "name": "PHP",
-      "bytes": 18470829,
-      "percentage": 17.74,
-      "color": "#4F5D95"
+      "name": "TypeScript",
+      "bytes": 6840406,
+      "percentage": 6.2,
+      "color": "#3178c6"
     },
     {
       "name": "Python",
       "bytes": 3370666,
-      "percentage": 3.24,
+      "percentage": 3.05,
       "color": "#3572A5"
-    },
-    {
-      "name": "TypeScript",
-      "bytes": 2849752,
-      "percentage": 2.74,
-      "color": "#3178c6"
     },
     {
       "name": "C++",
       "bytes": 2231179,
-      "percentage": 2.14,
+      "percentage": 2.02,
       "color": "#f34b7d"
     },
     {
       "name": "Go",
       "bytes": 2067297,
-      "percentage": 1.99,
+      "percentage": 1.87,
       "color": "#00ADD8"
     },
     {
       "name": "Vue",
       "bytes": 263157,
-      "percentage": 0.25,
+      "percentage": 0.24,
       "color": "#41b883"
     },
     {
       "name": "Java",
       "bytes": 223598,
-      "percentage": 0.21,
+      "percentage": 0.2,
       "color": "#b07219"
+    },
+    {
+      "name": "Shell",
+      "bytes": 194711,
+      "percentage": 0.18,
+      "color": "#89e051"
     },
     {
       "name": "Hack",
       "bytes": 185199,
-      "percentage": 0.18,
-      "color": "#878787"
-    },
-    {
-      "name": "Shell",
-      "bytes": 178962,
       "percentage": 0.17,
-      "color": "#89e051"
+      "color": "#878787"
     },
     {
       "name": "SCSS",
       "bytes": 174564,
-      "percentage": 0.17,
+      "percentage": 0.16,
       "color": "#c6538c"
     },
     {
       "name": "Less",
       "bytes": 144948,
-      "percentage": 0.14,
+      "percentage": 0.13,
       "color": "#1d365d"
     },
     {
       "name": "GDScript",
       "bytes": 130352,
-      "percentage": 0.13,
+      "percentage": 0.12,
       "color": "#355570"
     },
     {
       "name": "PowerShell",
       "bytes": 92204,
-      "percentage": 0.09,
+      "percentage": 0.08,
       "color": "#012456"
     },
     {
@@ -158,16 +158,16 @@
       "color": "#336790"
     },
     {
+      "name": "Dockerfile",
+      "bytes": 44939,
+      "percentage": 0.04,
+      "color": "#384d54"
+    },
+    {
       "name": "GDShader",
       "bytes": 39945,
       "percentage": 0.04,
       "color": "#478CBF"
-    },
-    {
-      "name": "Dockerfile",
-      "bytes": 35473,
-      "percentage": 0.03,
-      "color": "#384d54"
     },
     {
       "name": "Rich Text Format",
@@ -178,7 +178,7 @@
     {
       "name": "ActionScript",
       "bytes": 15982,
-      "percentage": 0.02,
+      "percentage": 0.01,
       "color": "#882B0F"
     },
     {
