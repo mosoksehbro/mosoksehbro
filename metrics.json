@@ -6,13 +6,13 @@
     "location": "Indonesia"
   },
   "summary": {
-    "total_contributions": 2547,
-    "total_commits": 24,
+    "total_contributions": 2553,
+    "total_commits": 29,
     "total_prs": 1,
     "total_issues": 0,
-    "current_streak": 4,
+    "current_streak": 5,
     "longest_streak": 24,
-    "public_repos": 9,
+    "public_repos": 10,
     "private_repos": 31,
     "collab_repos": 18,
     "weekday_distribution": [
@@ -43,8 +43,8 @@
       },
       {
         "day": "Fri",
-        "count": 221,
-        "ratio": 0.36
+        "count": 227,
+        "ratio": 0.37
       },
       {
         "day": "Sat",
@@ -53,54 +53,54 @@
       }
     ]
   },
-  "total_bytes": 111202345,
+  "total_bytes": 111845412,
   "languages": [
     {
       "name": "JavaScript",
-      "bytes": 31968991,
-      "percentage": 28.75,
+      "bytes": 31972896,
+      "percentage": 28.59,
       "color": "#f1e05a"
     },
     {
       "name": "C#",
-      "bytes": 23070807,
-      "percentage": 20.75,
+      "bytes": 23319561,
+      "percentage": 20.85,
       "color": "#7355dd"
+    },
+    {
+      "name": "Rust",
+      "bytes": 20357327,
+      "percentage": 18.2,
+      "color": "#dea584"
     },
     {
       "name": "PHP",
       "bytes": 19988962,
-      "percentage": 17.98,
+      "percentage": 17.87,
       "color": "#4F5D95"
-    },
-    {
-      "name": "Rust",
-      "bytes": 19972185,
-      "percentage": 17.96,
-      "color": "#dea584"
     },
     {
       "name": "TypeScript",
       "bytes": 6840406,
-      "percentage": 6.15,
+      "percentage": 6.12,
       "color": "#3178c6"
     },
     {
       "name": "Python",
-      "bytes": 3423551,
-      "percentage": 3.08,
+      "bytes": 3426983,
+      "percentage": 3.06,
       "color": "#3572A5"
     },
     {
       "name": "C++",
       "bytes": 2231179,
-      "percentage": 2.01,
+      "percentage": 1.99,
       "color": "#f34b7d"
     },
     {
       "name": "Go",
       "bytes": 2086700,
-      "percentage": 1.88,
+      "percentage": 1.87,
       "color": "#00ADD8"
     },
     {
@@ -117,7 +117,7 @@
     },
     {
       "name": "Shell",
-      "bytes": 194711,
+      "bytes": 196545,
       "percentage": 0.18,
       "color": "#89e051"
     },

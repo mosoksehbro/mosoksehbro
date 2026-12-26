@@ -7,7 +7,7 @@
 
     <g transform="translate(0, 0)">
       <text x="2" y="15" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="500">JavaScript</text>
-      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">28.75%</text>
+      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">28.59%</text>
       <svg width="205" x="0" y="25">
         <rect rx="4" ry="4" x="0" y="0" width="205" height="7" fill="#24283b" />
         <rect rx="4" ry="4" x="0" y="0" width="58" height="7" fill="#f1e05a" />
@@ -16,7 +16,7 @@
 
     <g transform="translate(0, 40)">
       <text x="2" y="15" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="500">C#</text>
-      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">20.75%</text>
+      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">20.85%</text>
       <svg width="205" x="0" y="25">
         <rect rx="4" ry="4" x="0" y="0" width="205" height="7" fill="#24283b" />
         <rect rx="4" ry="4" x="0" y="0" width="42" height="7" fill="#7355dd" />
@@ -24,26 +24,26 @@
     </g>
 
     <g transform="translate(0, 80)">
+      <text x="2" y="15" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="500">Rust</text>
+      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">18.20%</text>
+      <svg width="205" x="0" y="25">
+        <rect rx="4" ry="4" x="0" y="0" width="205" height="7" fill="#24283b" />
+        <rect rx="4" ry="4" x="0" y="0" width="37" height="7" fill="#dea584" />
+      </svg>
+    </g>
+
+    <g transform="translate(0, 120)">
       <text x="2" y="15" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="500">PHP</text>
-      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">17.98%</text>
+      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">17.87%</text>
       <svg width="205" x="0" y="25">
         <rect rx="4" ry="4" x="0" y="0" width="205" height="7" fill="#24283b" />
         <rect rx="4" ry="4" x="0" y="0" width="36" height="7" fill="#4F5D95" />
       </svg>
     </g>
 
-    <g transform="translate(0, 120)">
-      <text x="2" y="15" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="500">Rust</text>
-      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">17.96%</text>
-      <svg width="205" x="0" y="25">
-        <rect rx="4" ry="4" x="0" y="0" width="205" height="7" fill="#24283b" />
-        <rect rx="4" ry="4" x="0" y="0" width="36" height="7" fill="#dea584" />
-      </svg>
-    </g>
-
     <g transform="translate(0, 160)">
       <text x="2" y="15" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="500">TypeScript</text>
-      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">6.15%</text>
+      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">6.12%</text>
       <svg width="205" x="0" y="25">
         <rect rx="4" ry="4" x="0" y="0" width="205" height="7" fill="#24283b" />
         <rect rx="4" ry="4" x="0" y="0" width="12" height="7" fill="#3178c6" />
@@ -52,7 +52,7 @@
 
     <g transform="translate(0, 200)">
       <text x="2" y="15" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="500">Python</text>
-      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">3.08%</text>
+      <text x="225" y="34" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11px" font-weight="400">3.06%</text>
       <svg width="205" x="0" y="25">
         <rect rx="4" ry="4" x="0" y="0" width="205" height="7" fill="#24283b" />
         <rect rx="4" ry="4" x="0" y="0" width="6" height="7" fill="#3572A5" />
